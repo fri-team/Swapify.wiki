@@ -1,5 +1,4 @@
-# Test scenarios
-## Login
+# Login
 1. I am on introduction page.
 2. I fill email field with correct email.
 3. I fill password field with correct password.

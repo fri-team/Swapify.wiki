@@ -27,6 +27,6 @@
 3. I fill password field with **incorrect** password.
 4. I click the login button.
 5. I see error message, that mail addres don't exist.
-6. I change email to be correct.
+6. I change email to be **correct**.
 7. I click the login button.
 8. I see error message, that my password is incorrect.

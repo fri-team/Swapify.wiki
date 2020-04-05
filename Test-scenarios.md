@@ -1,4 +1,13 @@
-# Login scenario
+# Introduction page scenarios
+
+# Login scenarios
+
+## [LOGIN00] Test case verify if login form contains fields email address, password, reset password link and login button.
+1. I am on introduction page.
+2. I see email address field.
+3. I see password field.
+4. I see "forgot my password" link.
+5. I see login button.
 
 ## [LOGIN01] Test case valid email, valid password is entered.
 1. I am on introduction page.
@@ -47,3 +56,15 @@
 13. I fill password field with new password.
 14. I click the login button.
 15. I see timetable.
+
+# Register scenarios
+
+## [REGIS00] Test case verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+1. I am on register page.
+2. I see first name field.
+3. I see last name field.
+4. I see email address field.
+5. I see password field.
+6. I see confirm password field.
+7. I see checkbox with link to "Terms of use".
+8. I see register button.

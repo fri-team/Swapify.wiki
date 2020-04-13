@@ -1,7 +1,12 @@
-# Introduction page scenarios
+This page contains test scenarios for
+* [Introduction page](https://github.com/fri-team/Swapify/wiki/Test-scenarios#introduction-page-scenarios)
+* [Login](https://github.com/fri-team/Swapify/wiki/Test-scenarios#login-scenarios)
+* [Registration](https://github.com/fri-team/Swapify/wiki/Test-scenarios#register-scenarios)
+* Change of personal number
 
+# Introduction page scenarios
 # Login scenarios
-## Preconditions**
+## Preconditions
 * I am on introduction page.
 ## References 
 * `login.spec.js`
@@ -14,24 +19,28 @@
 4. I see login button.
 
 ### [LOGIN01] Test case valid email, valid password is entered.
+**Steps**
 1. I fill email field with **correct** email.
 2. I fill password field with **correct** password.
 3. I click the login button.
 4. I see timetable.
 
 ### [LOGIN02] Test case valid email, invalid password is entered.
+**Steps**
 1. I fill email field with **correct** email.
 2. I fill password field with **incorrect** password.
 3. I click the login button.
 4. I see error message, that my password is incorrect.
 
 ### [LOGIN03] Test case invalid email, valid password is entered.
+**Steps**
 1. I fill email field with **incorrect** email.
 2. I fill password field with **correct** password.
 3. I click the login button.
 4. I see error message, that mail address don't exist.
 
 ### [LOGIN04] Test case invalid email, invalid password is entered.
+**Steps**
 1. I fill email field with **incorrect** email.
 2. I fill password field with **incorrect** password.
 3. I click the login button.
@@ -41,6 +50,7 @@
 7. I see error message, that my password is incorrect.
 
 ### [LOGIN05] Test case verify if "forgot my password" functionality reset password for existing email address.
+**Steps**
 1. I click on "forgt my password" link.
 2. I enter existing email address.
 3. I see notification, that link for password reset was sent to my email address.
@@ -60,6 +70,7 @@
 
 ## Test cases
 ### [REGIS00] Test case verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+**Steps**
 1. I am on register page.
 2. I see first name field.
 3. I see last name field.

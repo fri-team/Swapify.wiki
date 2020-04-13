@@ -5,41 +5,59 @@ This page contains test scenarios for
 * Change of personal number
 
 # Introduction page scenarios
+
 # Login scenarios
+
 ## Preconditions
 * I am on introduction page.
+
 ## References 
 * `login.spec.js`
+
 ## Test cases
+
 ### [LOGIN00] Test case verify if login form contains fields email address, password, reset password link and login button.
-**Steps**
+
+**Results**
 1. I see email address field.
 1. I see password field.
 3. I see "forgot my password" link.
 4. I see login button.
 
 ### [LOGIN01] Test case valid email, valid password is entered.
+
 **Steps**
 1. I fill email field with **correct** email.
 2. I fill password field with **correct** password.
 3. I click the login button.
-4. I see timetable.
+
+**Results**
+* I am logged in and see timetable.
 
 ### [LOGIN02] Test case valid email, invalid password is entered.
+
 **Steps**
 1. I fill email field with **correct** email.
 2. I fill password field with **incorrect** password.
 3. I click the login button.
 4. I see error message, that my password is incorrect.
 
+**Results**
+* I am not logged in.
+
 ### [LOGIN03] Test case invalid email, valid password is entered.
+
 **Steps**
 1. I fill email field with **incorrect** email.
 2. I fill password field with **correct** password.
 3. I click the login button.
 4. I see error message, that mail address don't exist.
 
+**Results**
+* I am not logged in.
+
 ### [LOGIN04] Test case invalid email, invalid password is entered.
+
 **Steps**
 1. I fill email field with **incorrect** email.
 2. I fill password field with **incorrect** password.
@@ -48,6 +66,9 @@ This page contains test scenarios for
 5. I change email to be **correct**.
 6. I click the login button.
 7. I see error message, that my password is incorrect.
+
+**Results**
+* I am not logged in.
 
 ### [LOGIN05] Test case verify if "forgot my password" functionality reset password for existing email address.
 **Steps**

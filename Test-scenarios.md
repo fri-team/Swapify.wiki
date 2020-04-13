@@ -14,7 +14,7 @@ This page contains test scenarios for
 * Current page is "Introduction page" (/).
 
 ## References 
-* `login.spec.js`
+* `WebApp/testsGUI/scenarios/login.spec.js`
 
 ## Test cases
 

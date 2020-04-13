@@ -6,6 +6,22 @@ This page contains test scenarios for
 
 # Introduction page scenarios
 
+## General preconditions
+* Current page is "Introduction page" (/).
+
+## References 
+* `WebApp/testsGUI/scenarios/intro.spec.js`
+
+## Test cases
+
+### [INTRO00] Verify, if introduction page contains logo, tab menu, login form and about us page link.
+
+**Results**
+* I see Swapify logo.
+* I see tab menu.
+* I see login form.
+* I see link to About us page in footer.
+
 # Login scenarios
 
 ## General preconditions
@@ -18,15 +34,15 @@ This page contains test scenarios for
 
 ## Test cases
 
-### [LOGIN00] Test case verify if login form contains fields email address, password, reset password link and login button.
+### [LOGIN00] Verify if login form contains fields email address, password, reset password link and login button.
 
 **Results**
-1. I see email address field.
-1. I see password field.
-3. I see "forgot my password" link.
-4. I see login button.
+* I see email address field.
+* I see password field.
+* I see "forgot my password" link.
+* I see login button.
 
-### [LOGIN01] Test case valid email, valid password is entered.
+### [LOGIN01] Valid email, valid password is entered.
 
 **Steps**
 1. I fill email field with **correct** email.
@@ -36,7 +52,7 @@ This page contains test scenarios for
 **Results**
 * I am logged in and see timetable.
 
-### [LOGIN02] Test case valid email, invalid password is entered.
+### [LOGIN02] Valid email, invalid password is entered.
 
 **Steps**
 1. I fill email field with **correct** email.
@@ -47,7 +63,7 @@ This page contains test scenarios for
 **Results**
 * I am not logged in.
 
-### [LOGIN03] Test case invalid email, valid password is entered.
+### [LOGIN03] Invalid email, valid password is entered.
 
 **Steps**
 1. I fill email field with **incorrect** email.
@@ -58,7 +74,7 @@ This page contains test scenarios for
 **Results**
 * I am not logged in.
 
-### [LOGIN04] Test case invalid email, invalid password is entered.
+### [LOGIN04] Invalid email, invalid password is entered.
 
 **Steps**
 1. I fill email field with **incorrect** email.
@@ -72,7 +88,7 @@ This page contains test scenarios for
 **Results**
 * I am not logged in.
 
-### [LOGIN05] Test case verify if "forgot my password" functionality reset password for existing email address.
+### [LOGIN05] Verify if "forgot my password" functionality reset password for existing email address.
 **Steps**
 1. I click on "forgt my password" link.
 2. I enter existing email address.
@@ -92,7 +108,7 @@ This page contains test scenarios for
 # Register scenarios
 
 ## Test cases
-### [REGIS00] Test case verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+### [REGIS00] Verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
 **Steps**
 1. I am on register page.
 2. I see first name field.

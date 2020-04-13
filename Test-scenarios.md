@@ -8,7 +8,9 @@ This page contains test scenarios for
 
 # Login scenarios
 
-## Preconditions
+## General preconditions
+* Existence of test user.
+* Test user has confirmed email address.
 * I am on introduction page.
 
 ## References 

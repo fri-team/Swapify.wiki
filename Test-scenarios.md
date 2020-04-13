@@ -11,7 +11,7 @@ This page contains test scenarios for
 ## General preconditions
 * Existence of test user.
 * Test user has confirmed email address.
-* I am on introduction page.
+* Current page is "Introduction page" (/).
 
 ## References 
 * `login.spec.js`

@@ -26,8 +26,8 @@ This page contains test scenarios for
 # Login scenarios
 
 ## General preconditions
-* Existence of test user with **confirmed** email address.
-* Existence of test user with **unconfirmed** email address.
+* Existence of test user with **confirmed** email address. (Oleg)
+* Existence of test user with **unconfirmed** email address. (Nikita)
 * Test user has confirmed email address.
 * Current page is "Introduction page" (/).
 
@@ -110,6 +110,17 @@ This page contains test scenarios for
 12. I fill password field with new password.
 13. I click the login button.
 14. I see timetable.
+
+**Results**
+* I am logged in.
+
+### [LOGIN06] Verify if user is not able to login until he confirms his email address.
+
+**Steps**
+1. I fill email field with **correct** email.
+2. I fill password field with **incorrect** password.
+3. I click the login button.
+4. I see error message, that my email address is not confirmed.
 
 **Results**
 * I am logged in.

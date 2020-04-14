@@ -90,6 +90,10 @@ This page contains test scenarios for
 * I am not logged in.
 
 ### [LOGIN05] Verify if "forgot my password" functionality reset password for existing email address.
+
+**Notes**
+* _Not implemented yet_
+
 **Steps**
 1. I click on "forgot my password" link.
 2. I enter existing email address.

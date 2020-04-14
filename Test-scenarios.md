@@ -121,15 +121,18 @@ This page contains test scenarios for
 
 ### [REGIS00] Verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
 
+**Results**
+* I see first name field.
+* I see last name field.
+* I see email address field.
+* I see password field.
+* I see confirm password field.
+* I see checkbox with link to "Terms of use".
+* I see register button.
+
+### [REGIS01] Verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+
 **Steps**
-1. I am on register page.
-2. I see first name field.
-3. I see last name field.
-4. I see email address field.
-5. I see password field.
-6. I see confirm password field.
-7. I see checkbox with link to "Terms of use".
-8. I see register button.
 
 **Results**
 * I am registered.

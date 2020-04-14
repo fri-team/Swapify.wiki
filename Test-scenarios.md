@@ -130,7 +130,7 @@ This page contains test scenarios for
 * I see checkbox with link to "Terms of use".
 * I see register button.
 
-### [REGIS01] Verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+### [REGIS01] Verify, if I am able to register.
 
 **Steps**
 
@@ -141,16 +141,49 @@ This page contains test scenarios for
 # Change personal number scenarios
 
 ## General preconditions
-* Current page is "Introduction page" (/register).
+* I am logged in.
+* Current page is "Timetable" (/timetable).
 
 ## References 
 * `WebApp/testsGUI/scenarios/personalNumber.spec.js`
 
 ## Test cases
 
+### [PENUM01] Verify, if change of personal number (existing) will bring student timetable (there is at lest one block).
+
+**Steps**
+
+1. I click on my name in upper toolbar.
+2. I see profile menu.
+3. I click on "Change personal number" button.
+4. I am on page /personal-number.
+5. I fill number field with **existing** personal number.
+6. I click "Save" button.
+7. I see at least one block in my timetable.
+
+**Results**
+* I am able to change my personal number
+* In my timetable, I can see my courses.
+
+### [PENUM02] Verify, if change of personal number (not existing) will show error.
+
+**Steps**
+
+1. I click on my name in upper toolbar.
+2. I see profile menu.
+3. I click on "Change personal number" button.
+4. I am on page /personal-number.
+5. I fill number field with **not existing** personal number.
+6. I click "Save" button.
+7. I see error, which says, that entered number does not exist.
+
+**Results**
+* I am not able to change my personal number.
+
 # Delete block scenarios
 
 ## General preconditions
+* I am logged in.
 * Current page is "Introduction page" (/register).
 
 ## References 

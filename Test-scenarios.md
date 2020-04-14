@@ -26,7 +26,8 @@ This page contains test scenarios for
 # Login scenarios
 
 ## General preconditions
-* Existence of test user.
+* Existence of test user with **confirmed** email address.
+* Existence of test user with **unconfirmed** email address.
 * Test user has confirmed email address.
 * Current page is "Introduction page" (/).
 

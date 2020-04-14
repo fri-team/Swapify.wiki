@@ -90,7 +90,7 @@ This page contains test scenarios for
 
 ### [LOGIN05] Verify if "forgot my password" functionality reset password for existing email address.
 **Steps**
-1. I click on "forgt my password" link.
+1. I click on "forgot my password" link.
 2. I enter existing email address.
 3. I see notification, that link for password reset was sent to my email address.
 4. I click on link in mail to reset my password.
@@ -105,10 +105,21 @@ This page contains test scenarios for
 13. I click the login button.
 14. I see timetable.
 
+**Results**
+* I am logged in.
+
 # Register scenarios
 
+## General preconditions
+* Current page is "Introduction page" (/register).
+
+## References 
+* `WebApp/testsGUI/scenarios/registration.spec.js`
+
 ## Test cases
+
 ### [REGIS00] Verify if registration form contains fields first name, last name, email address, password, confirm password, terms of use and register button.
+
 **Steps**
 1. I am on register page.
 2. I see first name field.
@@ -118,3 +129,27 @@ This page contains test scenarios for
 6. I see confirm password field.
 7. I see checkbox with link to "Terms of use".
 8. I see register button.
+
+**Results**
+* I am registered.
+* I recieved confirmation email.
+
+# Change personal number scenarios
+
+## General preconditions
+* Current page is "Introduction page" (/register).
+
+## References 
+* `WebApp/testsGUI/scenarios/personalNumber.spec.js`
+
+## Test cases
+
+# Delete block scenarios
+
+## General preconditions
+* Current page is "Introduction page" (/register).
+
+## References 
+* `WebApp/testsGUI/scenarios/deleteBlock.spec.js`
+
+## Test cases

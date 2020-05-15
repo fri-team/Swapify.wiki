@@ -8,7 +8,8 @@ Documentation should cover al least these topics:
 **Frontend**
 
     explained what components are for
-    visually describe all pages and components with their names in project, maybe also wit some comments about
+    visually describe all pages and components with their names in project, 
+    maybe also wit some comments about
 
 **Backend**
 

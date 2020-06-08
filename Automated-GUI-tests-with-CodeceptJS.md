@@ -137,6 +137,19 @@ Scenario('[LOGIN01] Valid email, valid password is entered.', async (I) => {
 All the possible methods, that can be called are in file `steps.d.td`.
 5. And that's it. Now you can run your test.
 
+# Mongo2Go DB configuration
+
+You can change testing data stored in _Mongo2Go_ database by changing them in running web application - _Swapify_. After that, when your data are ready, open terminal window, change directory to `/Tests/FixedDB` folder and perform export of database. In terminal window run
+
+> Backend application must be running.
+
+> Don't forget to change `<PC_USER_NAME>` and `<COLLECTON_NAME>`
+
+```
+C:\Users\<PC_USER_NAME>\.nuget\packages\mongo2go\2.2.8\tools\mongodb-win32-x86_64-2008plus-ssl-4.0.2\bin\mongoexport.exe /db:Swapify /collection:<COLLECTON_NAME> /out:<COLLECTON_NAME>.json
+```
+Run command above for all changed collections. To avoid errors perform export for all collections (**BlockChangeRequest, Course, Notification, Student, users**).
+
 # Useful links
 * CodeceptJS [https://codecept.io](https://codecept.io)
 * CodeceptJS Documentation on W3cubDocs [https://docs.w3cub.com/codeceptjs/](https://docs.w3cub.com/codeceptjs/)

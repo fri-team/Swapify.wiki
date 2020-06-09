@@ -1,3 +1,20 @@
+# Introduction
+
+Through development proces, it's necessary to test our application not only with unit tests but also from user's view angle. We can do that manually (test application as user), what can be very time-consuming. Most (not every) features or functions can be tested automatically via test software. For our application, we chose _CodeceptJS_ automation tool, which provide us main benefits of automated GUI testing:
+* consistency of tests
+* increased efficiency
+* time saving
+
+GUI tests help us find bugs, that can be unclear to find. Most of them will be connected with frontend code (_React_), where they are and also will be written, but can also point out backend bugs.
+
+**When to write new GUI test ?**
+
+Every time, when new feature is created on frontend. In case, new feature will affect some other functionality, don't forget tu update all affected tests.
+
+**When to run tests ?**
+
+Always before commit changes to code. Steps, how to run test are [here](https://github.com/fri-team/Swapify/wiki/Automated-GUI-tests-with-CodeceptJS#run-existing-tests).
+
 # Install packages
 
 To be able to create and run tests it’s needed to install all the packages in folder `testsGUI`. Make sure you are in `WebApp` folder.
@@ -143,7 +160,7 @@ You can change testing data stored in _Mongo2Go_ database by changing them in ru
 
 > Backend application must be running.
 
-> Don't forget to change `<PC_USER_NAME>` and `<COLLECTON_NAME>`
+> Don't forget to change `<PC_USER_NAME>` and `<COLLECTON_NAME>`.
 
 ```
 C:\Users\<PC_USER_NAME>\.nuget\packages\mongo2go\2.2.8\tools\mongodb-win32-x86_64-2008plus-ssl-4.0.2\bin\mongoexport.exe /db:Swapify /collection:<COLLECTON_NAME> /out:<COLLECTON_NAME>.json

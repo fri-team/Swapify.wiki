@@ -9,7 +9,7 @@ GUI tests help us find bugs, that can be unclear to find. Most of them will be c
 
 **When to write new GUI test ?**
 
-Every time, when new feature is created on frontend. In case, new feature will affect some other functionality, don't forget tu update all affected tests.
+Every time, when new feature is created on frontend. In case, new feature will affect some other functionality, **don't forget to update all affected tests**.
 
 **When to run tests ?**
 

@@ -90,10 +90,12 @@ Run tests frontend test located in WebApp/src folder:
 Status badges show whether a workflow is currently failing or passing.
 
 Syntax for adding badge of default branch:
->`![](https://github.com/<OWNER>/<REPOSITORY>/workflows/<WORKFLOW_NAME>/badge.svg`)
 
-Our badge with a redirection link to the builds:
->`[![Build Status](https://github.com/fri-team/Swapify/workflows/GitHub%20Actions/badge.svg?branch=develop)](https://github.com/fri-team/Swapify/actions?query=branch%3Adevelop)`
+    ![](https://github.com/<OWNER>/<REPOSITORY>/workflows/<WORKFLOW_NAME>/badge.svg`)
+
+Our current badge for develop branch and with a redirection link to the builds:
+
+    [![Build Status](https://github.com/fri-team/Swapify/workflows/GitHub%20Actions/badge.svg?branch=develop)](https://github.com/fri-team/Swapify/actions?query=branch%3Adevelop)`
 
 ### ToDo:
 >Currently automated gui tests aren't tested by github actions.

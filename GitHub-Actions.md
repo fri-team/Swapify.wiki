@@ -1,4 +1,8 @@
 # Continuous integration (CI)
+GitHub Actions help automate software development workflows in the same place as stored code and collaborate on pull requests.
+Workflows are custom automated processes that can be set up in repository to build, test, package, release, or deploy any code project on GitHub.
+In our case so far, workflow is set up to build and run tests of our code. It's triggered on every push to github repository. If pull request has a failed workflow run merge into develop won't be allowed.
+
 Complete github actions documentation could be find on:
 
     https://help.github.com/en/actions

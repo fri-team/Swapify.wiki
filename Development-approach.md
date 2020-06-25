@@ -39,16 +39,16 @@ Github
 o	Unit tests – na FE aj BE
 o	Automated GUI tests 
 * Coding guidelines – používa sa model-view-controller (MVC) 
- 		      – práca je rozdelená na FE a BE
+ 		    – práca je rozdelená na FE a BE
 # Meetings
 * Tím sa stretáva dvakrát do týždňa. Stretnutie začína stand-upom, kde každý povie, čo od posledného stretnutia spravil. Nasledujú otázky v prípade problémov či nezrovnalostí a  plánovanie ďalšieho postupu. 
 * Pokiaľ sa člen tímu nemôže zúčastniť stretnutia, je potrebné o tom informovať ostatných.
 
 # Komunikačné kanály
 * Na komunikáciu sa využíva: 
-* * Discord (https://discord.gg/MbhPwUg)
-* * Slack (www.fri-team-group.slack.com)
-* * Github (https://github.com/fri-team/Swapify)  
+* * Discord _(https://discord.gg/MbhPwUg)_
+* * Slack _(www.fri-team-group.slack.com)_
+* * Github _(https://github.com/fri-team/Swapify)  _
 * Slack – hlavný komunikačný kanál pre písomnú komunikáciu
 * Discord umožňuje aj audio hovory a zdieľanie obrazovky, čím je možné zefektívniť komunikáciu. 
 * Github obsahuje prehľad taskov. Pomocou neho sledujeme pracovný workflow. Umožňuje pridávať k taskom bližšiu špecifikáciu a popisy, a tiež aj komentáre, vďaka ktorým je možné aktualizovať ich status.

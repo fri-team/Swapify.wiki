@@ -13,10 +13,10 @@ Na projekte sa pracuje v niekoľkých šprintoch, ktoré majú vopred stanovenú
 * Semester je rozdelený do 2-3 šprintov. Na začiatku semestra sa vytvorí backlog obsahujúci množstvo taskov, ktorým sa tím bude v priebehu projektu venovať. Pred spustením každého šprintu je potrebný planning, kde sa prerozdelia prioritné tasky a budú sa v konkrétnom šprinte riešiť. 
 * Každý má priradené svoje tasky. Tím vzájomne spolupracuje, takže v prípade potreby môže člen tímu konzultovať task na stretnutí či požiadať o pomoc iného kódera. Tímu koordinačne pomáha aj Scrum master. 
 * Rozdelenie tímu je takéto:
-> Andrej Rábek – frontend (FE)- automatické GUI testy
-> Braňo Tvrdý – frontend – vývoj funkcionalít
-> Marek Zorvan – backend (BE) - deploy, AWS
-> Matej Kopera – backend - GitHub actions
+> * Andrej Rábek – frontend (FE)- automatické GUI testy
+> * Braňo Tvrdý – frontend – vývoj funkcionalít
+> * Marek Zorvan – backend (BE) - deploy, AWS
+> * Matej Kopera – backend - GitHub actions
 * Na konci šprintu sa spraví demo, kde sa zhrnie všetko, na čom tím pracoval počas šprintu. Vyhodnotí sa šprint, či sa stihli naplniť všetky ciele. Ak nie, hľadá sa príčina prečo, aby sa zabránilo podobným chybám v ďalších šprintoch. 
 Github
 * Na sledovanie pracovného workflow sa používa nástroj Github. 

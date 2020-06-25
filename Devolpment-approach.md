@@ -1,4 +1,4 @@
-**# Agilný vývoj (Scrum)**
+# Agilný vývoj (Scrum)**
 Metodika Scrum sa zakladá na **samo-organizovaných tímoch**. Pokyny a príkazy neprichádzajú od nadriadených či projektového manažéra, ale práca je organizovaná tímom samotným. To predstavuje výrazný rozdiel oproti klasickým metódam projektového riadenia. 
 V tíme pracujúcom podľa Scrum nájdeme vždy tri nasledovné roly: 
 •	Product owner –  predstavuje požiadavky a určuje ich prioritu.

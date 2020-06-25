@@ -1,18 +1,20 @@
-# Agilný vývoj (Scrum)**
+# Agilný vývoj (Scrum)
 Metodika Scrum sa zakladá na **samo-organizovaných tímoch**. Pokyny a príkazy neprichádzajú od nadriadených či projektového manažéra, ale práca je organizovaná tímom samotným. To predstavuje výrazný rozdiel oproti klasickým metódam projektového riadenia. 
-V tíme pracujúcom podľa Scrum nájdeme vždy tri nasledovné roly: 
-•	Product owner –  predstavuje požiadavky a určuje ich prioritu.
-•	Scrum master – stará sa o dodržiavanie Scrum procesov počas projektu a zabezpečuje, že tím venuje maximum svojho času vývoju a nie je rušený okolím.
-•	Tím – tím developerov participujúcich na analýze, vývoji, testovaní...
+
+V tíme pracujúcom podľa Scrum nájdeme vždy **tri nasledovné roly**: 
+* Product owner –  predstavuje požiadavky a určuje ich prioritu.
+* Scrum master – stará sa o dodržiavanie Scrum procesov počas projektu a zabezpečuje, že tím venuje maximum svojho času vývoju a nie je rušený okolím.
+* Tím – tím developerov participujúcich na analýze, vývoji, testovaní...
+
 Všetky roly spolu tvoria tím, ktorý je ako celok zodpovedný za odovzdanie produktu. 
 Na projekte sa pracuje v niekoľkých šprintoch, ktoré majú vopred stanovenú dobu trvania (zvyčajne 2 týždne). Typické sú stretnutia tímu na dennej báze. Na konci každého šprintu by mal byť produkt hotový, resp. jeho časť, ktorú je možné ukázať zákazníkovi a získať od neho spätnú väzbu.  
  
 # Šprinty
-•	Semester je rozdelený do 2-3 šprintov. Na začiatku semestra sa vytvorí backlog obsahujúci množstvo taskov, ktorým sa tím bude v priebehu projektu venovať. Pred spustením každého šprintu je potrebný planning, kde sa prerozdelia prioritné tasky a budú sa v konkrétnom šprinte riešiť. 
-•	Každý má priradené svoje tasky. Tím vzájomne spolupracuje, takže v prípade potreby môže člen tímu konzultovať task na stretnutí či požiadať o pomoc iného kódera. Tímu koordinačne pomáha aj Scrum master. 
-•	Rozdelenie tímu je takéto:
-o	Andrej Rábek – frontend (FE)- automatické GUI testy
-o	Braňo Tvrdý – frontend – vývoj funkcionalít
+* Semester je rozdelený do 2-3 šprintov. Na začiatku semestra sa vytvorí backlog obsahujúci množstvo taskov, ktorým sa tím bude v priebehu projektu venovať. Pred spustením každého šprintu je potrebný planning, kde sa prerozdelia prioritné tasky a budú sa v konkrétnom šprinte riešiť. 
+* Každý má priradené svoje tasky. Tím vzájomne spolupracuje, takže v prípade potreby môže člen tímu konzultovať task na stretnutí či požiadať o pomoc iného kódera. Tímu koordinačne pomáha aj Scrum master. 
+* Rozdelenie tímu je takéto:
+> o	Andrej Rábek – frontend (FE)- automatické GUI testy
+> * o	Braňo Tvrdý – frontend – vývoj funkcionalít
 o	Marek Zorvan – backend (BE) - deploy, AWS
 o	Matej Kopera – backend - GitHub actions
 •	Na konci šprintu sa spraví demo, kde sa zhrnie všetko, na čom tím pracoval počas šprintu. Vyhodnotí sa šprint, či sa stihli naplniť všetky ciele. Ak nie, hľadá sa príčina prečo, aby sa zabránilo podobným chybám v ďalších šprintoch. 

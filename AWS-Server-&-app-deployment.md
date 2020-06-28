@@ -1,0 +1,86 @@
+# AWS Server & app deployment
+
+Our web application Swapify is currently working on AWS Server (region Frankfurt) with Ubuntu 18.04.3 LTS. 
+
+IP address of the server: **18.184.180.36**
+
+Web domain: [http://18.184.180.36/](http://18.184.180.36/)
+
+
+## AWS Management Console
+To create and manage AWS VM EC2 instances, sign-in ID and password provided by our AWS account owner is required.
+
+AWS console URL: [signin.aws.amazon.com/console](https://signin.aws.amazon.com/console)
+
+Sign in as **IAM user**.
+
+
+## Login to VM EC2 instance
+**Requirements:**
+* WinSCP, PuTTY or other.
+* Swapify SSH key (recieved from AWS EC2 instance creator)
+
+
+**Create new connection in WinSCP**
+
+1. New Site
+
+   **File protocol:** SFTP
+
+   **Host name:** 18.184.180.36
+
+   **Port number:** 22
+
+   **User name:** ubuntu
+
+   **Password:** (empty)
+
+2. Add SSH key "**swapify.ppk**"
+
+   Go to **Advanced...** in WinSCP New Site settings
+
+   Select SSH -> Authentication
+
+   Add path to Private key file (add path to your **swapify.ppk**)
+
+   Click **OK** and **Save**
+
+   Login setup is completed and you can now use WinSCP or right-click on your site and Open in PuTTY :)
+
+
+***
+
+**Note:**
+Using default *.pem key for SSH connection is also possible.
+
+(*.pem key is generated after creation of new EC2 instance)
+
+1. Copy your .pem key into Users/YourUsername/.ssh/ (hidden folder)
+
+2. Add identity using Git-Bash console (or other) in this folder and run command:
+
+   **$** ssh-add ~/.ssh/swapify-key.pem
+
+3. You can login using your Git-Bash with command:
+
+   **$** ssh -i swapify-key.pem ubuntu@18.184.180.36
+
+***
+### .pem to .ppk conversion
+
+**PuTTY Key Generator:**
+Coversions -> import key (your *.pem)
+
+**passphrase:** leave it empty
+
+***
+
+## Swapify location on EC2 instance
+
+Our application is located in **/home/ubuntu/Swapify**
+
+**/home/ubuntu/Swapify_settings** folder contains **appsettings.json** with setting and passwords for email server
+
+
+
+

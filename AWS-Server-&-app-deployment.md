@@ -80,6 +80,9 @@ Our application is located in **/home/ubuntu/Swapify**
 **/home/ubuntu/Swapify_settings** folder contains **appsettings.json** with setting and passwords for email server
 
 
+***
+
+
 # Docker & how to build applcation
 
 Swapify application runs using docker containers. Here is brief guide on how to build and run application.
@@ -91,15 +94,28 @@ Swapify application runs using docker containers. Here is brief guide on how to 
 
 After Swapify files are copied to server, you can build and run the application :)
 
-## Build
+Use **"sudo su"** for root access.
+
+root@ip-172-31-15-204:/home/ubuntu/Swapify#
+
+## Build & run
+
+**#** docker-compose up -d
 
 
 ## Stop
 
+**#** docker-compose down
 
 ## Rebuild
 
+**#** docker-compose down
 
+**#** docker rmi swapify-app -f
+
+**#** docker system prune
+
+**#** docker-compose up -d
 
 
 

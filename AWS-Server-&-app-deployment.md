@@ -53,7 +53,7 @@ Using default *.pem key for SSH connection is also possible.
 
 (*.pem key is generated after creation of new EC2 instance)
 
-1. Copy your .pem key into Users/YourUsername/.ssh/ (hidden folder)
+1. Copy your .pem key into **C:/Users/YourUsername/.ssh/** (hidden folder)
 
 2. Add identity using Git-Bash console (or other) in this folder and run command:
 

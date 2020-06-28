@@ -82,5 +82,26 @@ Our application is located in **/home/ubuntu/Swapify**
 **/home/ubuntu/Swapify_settings** folder contains **appsettings.json** with setting and passwords for email server
 
 
+# Docker & how to reload applcation
+
+Swapify application runs using docker containers. Here is brief guide on how to build and run application.
+
+**/home/ubuntu/Swapify/data** contains data for MongoDB and preserves them, even after application is turned off and containers deleted.
+
+**/home/ubuntu/Swapify/logs** contains error logs from BE
+
+
+## Build
+
+
+## Stop
+
+
+## Rebuild
+
+
+
+
+
 
 

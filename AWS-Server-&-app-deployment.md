@@ -1,5 +1,3 @@
-# AWS Server & app deployment
-
 Our web application Swapify is currently working on AWS Server (region Frankfurt) with Ubuntu 18.04.3 LTS. 
 
 IP address of the server: **18.184.180.36**
@@ -82,7 +80,7 @@ Our application is located in **/home/ubuntu/Swapify**
 **/home/ubuntu/Swapify_settings** folder contains **appsettings.json** with setting and passwords for email server
 
 
-# Docker & how to reload applcation
+# Docker & how to build applcation
 
 Swapify application runs using docker containers. Here is brief guide on how to build and run application.
 
@@ -90,6 +88,8 @@ Swapify application runs using docker containers. Here is brief guide on how to 
 
 **/home/ubuntu/Swapify/logs** contains error logs from BE
 
+
+After Swapify files are copied to server, you can build and run the application :)
 
 ## Build
 

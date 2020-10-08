@@ -3,7 +3,8 @@ Our web application Swapify is currently working on AWS Server (region Frankfurt
 IP address of the server: **18.193.17.141**
 
 Web domain: [http://18.193.17.141/](http://18.193.17.141/) 
-Will be [http://swapify.fri.uniza.sk/](http://swapify.fri.uniza.sk/) 
+
+Will be [http://swapify.fri.uniza.sk/](http://swapify.fri.uniza.sk/) in future.
 
 
 ## AWS Management Console

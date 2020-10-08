@@ -1,8 +1,9 @@
 Our web application Swapify is currently working on AWS Server (region Frankfurt) with Ubuntu 18.04.3 LTS. 
 
-IP address of the server: **18.184.180.36**
+IP address of the server: **18.193.17.141**
 
-Web domain: [http://18.184.180.36/](http://18.184.180.36/)
+Web domain: [http://18.193.17.141/](http://18.193.17.141/) 
+Will be [http://swapify.fri.uniza.sk/](http://swapify.fri.uniza.sk/) 
 
 
 ## AWS Management Console
@@ -25,7 +26,7 @@ Sign in as **IAM user**.
 
    **File protocol:** SFTP
 
-   **Host name:** 18.184.180.36
+   **Host name:** 18.193.17.141
 
    **Port number:** 22
 
@@ -61,7 +62,7 @@ Using default *.pem key for SSH connection is also possible.
 
 3. You can login using your Git-Bash with command:
 
-   **$** ssh -i swapify-key.pem ubuntu@18.184.180.36
+   **$** ssh -i swapify-key.pem ubuntu@18.193.17.141
 
 ***
 ### .pem to .ppk conversion
@@ -96,7 +97,7 @@ After Swapify files are copied to server, you can build and run the application 
 
 Use **"sudo su"** for root access.
 
-root@ip-172-31-15-204:/home/ubuntu/Swapify#
+root@ip-xxx-xx-xx-xx:/home/ubuntu/Swapify#
 
 ## Build & run
 

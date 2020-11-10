@@ -3,7 +3,7 @@ This page contains test scenarios for
 * [Login](https://github.com/fri-team/Swapify/wiki/Test-scenarios#login-scenarios)
 * [Registration](https://github.com/fri-team/Swapify/wiki/Test-scenarios#register-scenarios)
 * [Change of personal number](https://github.com/fri-team/Swapify/wiki/Test-scenarios#change-personal-number-scenarios)
-* [Add block](https://github.com/fri-team/Swapify/wiki/Test-scenarios/_edit#add-block-scenarios)
+* [Add block](https://github.com/fri-team/Swapify/wiki/Test-scenarios#add-block-scenarios)
 * [Delete block](https://github.com/fri-team/Swapify/wiki/Test-scenarios#delete-block-scenarios)
 
 

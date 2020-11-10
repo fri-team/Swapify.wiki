@@ -118,6 +118,9 @@ This page contains test scenarios for
 
 ### [LOGIN06] Verify if user is not able to login until he confirms his email address.
 
+**Notes**
+* _Not implemented yet_
+
 **Steps**
 1. I fill email field with **correct** email.
 2. I fill password field with **incorrect** password.

@@ -3,7 +3,9 @@ This page contains test scenarios for
 * [Login](https://github.com/fri-team/Swapify/wiki/Test-scenarios#login-scenarios)
 * [Registration](https://github.com/fri-team/Swapify/wiki/Test-scenarios#register-scenarios)
 * [Change of personal number](https://github.com/fri-team/Swapify/wiki/Test-scenarios#change-personal-number-scenarios)
+* [Add block](https://github.com/fri-team/Swapify/wiki/Test-scenarios/_edit#add-block-scenarios)
 * [Delete block](https://github.com/fri-team/Swapify/wiki/Test-scenarios#delete-block-scenarios)
+
 
 # Introduction page scenarios
 
@@ -195,6 +197,62 @@ This page contains test scenarios for
 
 **Results**
 * I am not able to change my personal number.
+
+# Add block scenarios
+
+## General preconditions
+* I am logged in.
+* Current page is "Timetable page" (/timetable).
+
+## References 
+* `WebApp/testsGUI/scenarios/addBlock.spec.js`
+
+## Test cases
+
+### [ADD00] Check, if click on empty field open up from for adding.
+
+**Steps**
+
+1. I click on empty block.
+2. I see add block form. 
+
+**Results**
+* I can fill form.
+
+### [ADD01] Add new block.
+
+**Steps**
+
+1. I click on empty block.
+2. I see add block form. 
+3. I fill course name field.
+4. I choose one course from sugestions.
+5. I fill teacher field.
+6. I field room field.
+7. I choose new block to be excercise.
+8. I click "Save".
+
+**Results**
+* I see new block with entered values.
+
+### [ADD02] Add new block with edited attributes.
+
+**Steps**
+
+1. I click on empty block.
+2. I see add block form. 
+3. I fill course name field.
+4. I choose one course from sugestions.
+5. I fill teacher field.
+6. I field room field.
+7. I select other day, that is prefilled.
+8. I change start hour of block.
+9. I change legth of block.
+10. I choose new block to be lecture.
+11. I click "Save".
+
+**Results**
+* I see new block with entered values.
 
 # Delete block scenarios
 

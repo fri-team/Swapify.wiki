@@ -261,9 +261,119 @@ This page contains test scenarios for
 
 ## General preconditions
 * I am logged in.
-* Current page is "Introduction page" (/register).
+* Current page is "Timetable page" (/timetable).
 
 ## References 
 * `WebApp/testsGUI/scenarios/deleteBlock.spec.js`
 
 ## Test cases
+
+### [DELETE01] Verify, if subject with lecture and exercise will be deleted from timetable
+
+**Steps**
+
+1. I click on block with lecture
+2. I see info card about lecture
+3. I click on button "Delete block"
+4. I click on block with exercise
+5. I see info card about exercise
+6. I click on button "Delete block"
+
+**Results**
+* I don't see exercise and lecture of deleted subject
+
+### [DELETE02] Verify, if only lecture will be removed and exercise will stay
+
+**Steps**
+
+1. I click on block with lecture
+2. I see info card about lecture
+3. I click on button "Delete block"
+
+**Results**
+* I don’t see lecture block but I see exercise block of this subject
+* Lecture was removed and exercise stay on board.
+
+### [DELETE03] Verify, if only exercise will be removed and lecture will stay
+
+**Steps**
+
+1. I click on block with exercise
+2. I see info card about exercise
+3. I click on button "Delete block"
+
+**Results**
+* I don’t see exercise block but I see lecture block of subject
+* Exercise was removed and lecture stay on board
+
+# Edit block scenarios
+
+## General preconditions
+* I am logged in.
+* Current page is "Timetable page" (/timetable).
+
+## References 
+* `WebApp/testsGUI/scenarios/editBlock.spec.js`
+
+## Test cases
+
+### [EDIT01] Verify, that modified length of subject will be correctly display on board
+
+**Steps**
+
+1. I click on block with subject
+2. I see info card about subject
+3. I click on button "Edit block"
+4. I change length field
+5. I click on button "Save"
+
+**Results**
+* I see subject with edited length on board
+
+### [EDIT02] Verify, if edited subject is saved (with informations) on board correctly
+
+**Steps**
+
+1. I click on block with subject
+2. I see info card about subject
+3. I click on button "Edit block"
+4. I change teacher field
+5. I change room field
+6. I select day of the subject
+7. I change start hour of subject
+8. I change length field
+9. I click on button "Save"
+
+**Results**
+* I see on board correctly edited block
+
+### [EDIT03] Verify, if lecture will be changed to laboratory
+
+**Steps**
+
+1. I click on block with lecture
+2. I see info card about lecture
+3. I click on button "Edit block"
+4. I change lecture to be exercise
+5. I click button "Save"
+6. I grab icon from edited subject
+7. I compare edited subject icon to exercise icon
+8. I click on block with edited subject
+9. I see info card about subject
+10. I see button "Request an exchange of exercises"
+
+**Results**
+* I see on board that icon of subject was changed successfully.
+
+### [EDIT04] Verify, if length of subject will not be modified with incorrect value
+
+**Steps**
+
+1. I click on block with subject
+2. I see info card about subject
+3. I click on button "Edit block"
+4. I changed length field to incorrect value
+5. I compare value of length field with max correct value of length field
+
+**Results**
+* I see that value of length field was changed to max value and incorrect value was disabled

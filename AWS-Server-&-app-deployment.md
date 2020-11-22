@@ -68,8 +68,8 @@ Using default *.pem key for SSH connection is also possible.
 ***
 ### .pem to .ppk conversion
 
-**PuTTY Key Generator:**
-Coversions -> import key (your *.pem)
+**PuTTY Key Generator(PuTTYgen):**
+Conversions -> import key (your *.pem (BEGIN RSA ... END RSA FILE))
 
 **passphrase:** leave it empty
 

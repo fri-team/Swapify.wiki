@@ -1,8 +1,8 @@
 Our web application Swapify is currently working on AWS Server (region Frankfurt) with Ubuntu 18.04.3 LTS. 
 
-IP address of the server: **18.193.17.141**
+IP address of the server: **3.121.231.86**
 
-Web domain: [http://18.193.17.141/](http://18.193.17.141/) 
+Web domain: [http://3.121.231.86/](http://3.121.231.86/) 
 
 Will be [http://swapify.fri.uniza.sk/](http://swapify.fri.uniza.sk/) in future.
 
@@ -27,7 +27,7 @@ Sign in as **IAM user**.
 
    **File protocol:** SFTP
 
-   **Host name:** 18.193.17.141
+   **Host name:** 3.121.231.86
 
    **Port number:** 22
 
@@ -63,7 +63,7 @@ Using default *.pem key for SSH connection is also possible.
 
 3. You can login using your Git-Bash with command:
 
-   **$** ssh -i swapify-key.pem ubuntu@18.193.17.141
+   **$** ssh -i swapify-key.pem ubuntu@3.121.231.86
 
 ***
 ### .pem to .ppk conversion
